@@ -15,7 +15,7 @@ function Home() {
       {/* Hero Section */}
       <section
         id="home"
-        className="relative min-h-[500px] flex flex-col items-center px-5 pt-12 pb-12 text-center bg-cover bg-center"
+        className="relative min-h-[350px] sm:min-h-[500px] flex flex-col items-center px-5 pt-12 pb-12 text-center bg-cover bg-center"
         style={{ backgroundImage: `url(${heroBg})` }}
       >
         <div className="absolute inset-0 bg-linear-to-b from-transparent from-60% to-[#f9f8ff]"></div>
@@ -42,7 +42,7 @@ function Home() {
         </div>
 
         {/* Side Cards */}
-        <div className="relative z-10 flex flex-col sm:flex-row gap-4 mt-8 lg:contents">
+        <div className="relative z-10 hidden sm:flex sm:flex-row gap-4 mt-8 lg:contents"> 
 
           {/* Server Card */}
           <div className="lg:absolute lg:top-52 lg:left-10 xl:left-40 w-56 bg-white/90 rounded-2xl p-4 text-left shadow-lg shadow-purple-200">
